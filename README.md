@@ -16,7 +16,7 @@ O site mantém sua identidade original: preto, azul `#0494ea`, tipografia Poppin
 
 ## Projetos selecionados
 
-<img src="docs/portfolio-projetos.webp" alt="Galeria de projetos do portfólio, com APEX Reader, Kreature, Saltim Café e ForgeFit" width="100%">
+<img src="docs/portfolio-projetos.webp" alt="Galeria de projetos do portfólio, com APEX Reader, Kreature, Saltim Café, ForgeFit e Dexu" width="100%">
 
 | Projeto | O que desenvolve | Acesso |
 | :--- | :--- | :--- |
@@ -24,8 +24,21 @@ O site mantém sua identidade original: preto, azul `#0494ea`, tipografia Poppin
 | **Kreature** | Gestão financeira pessoal e importação de dados. | [Código](https://github.com/Taverna-Hub/Kreature) |
 | **Saltim Café** | Gestão operacional de cafeteria e análise dos dados de estoque e vendas. | [Código](https://github.com/Voltz-Corp/Projetos-6-Saltim) |
 | **ForgeFit** | Gestão de academias, reservas, presença e cancelamento. | [Demonstração](https://forgefit.vercel.app/) · [Código](https://github.com/Thomazrlima/ForgeFit) |
+| **Dexu** | Planejamento de times Pokémon, habilidades, golpes e cobertura para a campanha de SoulSilver. | [Código](https://github.com/Thomazrlima/Dexu) |
 
-As imagens da galeria são uma captura arquivada da interface do APEX Reader e as marcas oficiais publicadas nos repositórios dos demais projetos. Não são mockups.
+A galeria mostra as marcas oficiais inicialmente; passe o mouse sobre a imagem ou toque em **Ver tela** no celular para ver a captura real da aplicação. O botão também funciona por teclado. Os links de cada projeto permanecem separados.
+
+<img src="docs/portfolio-projetos-hover.webp" alt="Capturas reais exibidas ao alternar cada projeto" width="100%">
+
+### Origem das capturas
+
+- **APEX Reader:** estante em execução a partir da distribuição publicada; [leitor público](https://apex-reader-demo-thomaz.admirablepeacock64.chatgpt.site).
+- **Kreature:** frontend executado com o [fixture e2e oficial](https://github.com/Taverna-Hub/Kreature/tree/main/e2e) adaptado localmente a transações sintéticas de demonstração em quatro meses, sem acesso à conta ou ao Supabase.
+- **Saltim Café:** dashboard local, backend FastAPI e PostgreSQL com os [CSV sintéticos do próprio repositório](https://github.com/Voltz-Corp/Projetos-6-Saltim/tree/main/data).
+- **ForgeFit:** frontend real executado em ambiente de demonstração isolado, com os dados de [mockData do próprio repositório](https://github.com/Thomazrlima/ForgeFit/blob/main/projeto/frontend/src/main/react/src/pages/Aulas/mockData.ts). Não é captura de produção ou dados reais de alunos.
+- **Dexu:** captura de teste funcional do Team Builder integrando a versão do projeto; [repositório](https://github.com/Thomazrlima/Dexu). Não representa hospedagem pública.
+
+As capturas foram comprimidas em WebP para o portfólio; não são mockups. Os dados de demonstração não representam contas ou transações de pessoas reais.
 
 ## Pipeline Challenge
 
