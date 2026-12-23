@@ -24,7 +24,7 @@ O site mantém sua identidade original: preto, azul `#0494ea`, tipografia Poppin
 | **Kreature** | Gestão financeira pessoal e importação de dados. | [Código](https://github.com/Taverna-Hub/Kreature) |
 | **Saltim Café** | Gestão operacional de cafeteria e análise dos dados de estoque e vendas. | [Código](https://github.com/Voltz-Corp/Projetos-6-Saltim) |
 | **ForgeFit** | Gestão de academias, reservas, presença e cancelamento. | [Demonstração](https://forgefit.vercel.app/) · [Código](https://github.com/Thomazrlima/ForgeFit) |
-| **Dexu** | Planejamento de times Pokémon, habilidades, golpes e cobertura para a campanha de SoulSilver. | [Código](https://github.com/Thomazrlima/Dexu) |
+| **Dexu** | Planejamento de times em 38 jogos principais de Pokémon, com regras por campanha, cobertura por tipo e Pokédex de 1.025 espécies. | [Código](https://github.com/Thomazrlima/Dexu) |
 
 A galeria mostra as marcas oficiais inicialmente; passe o mouse sobre a imagem ou toque em **Ver tela** no celular para ver a captura real da aplicação. O botão também funciona por teclado. Os links de cada projeto permanecem separados.
 
