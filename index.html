@@ -1,83 +1,159 @@
-<!doctype html>
-<html lang="pt-BR">
+<!DOCTYPE html>
+<html lang="pt-br">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Thomaz Lima — Engenharia de Dados, desenvolvimento de software e projetos.">
-  <meta name="theme-color" content="#000000">
-  <link rel="icon" href="images/sitelogo.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script src="menu.js" defer></script>
-  <title>Thomaz Lima | Portfólio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/sitelogo.png">
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- FIM GOOGLE FONTES -->
+    <!-- BOOTSTRAP ICONS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <!-- FIM BOOTSTRAP ICONS -->
+    <link rel="stylesheet" href="style.css">
+
+    <script src="menu.js" defer></script>
+
+    <title>Thomaz Lima</title>
 </head>
 <body>
-  <a class="skip" href="#inicio">Pular para o conteúdo</a>
-  <header class="header">
-    <div class="container nav-wrap">
-      <a href="#inicio" class="brand"><img src="images/logo.png" alt="Thomaz Lima" width="98" height="33"></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation"><span></span><span></span><span></span><span class="sr-only">Abrir menu</span></button>
-      <nav id="navigation" aria-label="Navegação principal">
-        <a href="#inicio">Início</a><a href="#projetos">Projetos</a><a href="#sobre">Sobre</a><a href="#especialidades">Especialidades</a><a class="nav-contact" href="#contato">Contato <span class="arrow arrow-ne" aria-hidden="true"></span></a>
-      </nav>
-    </div>
-  </header>
-  <main>
-    <section id="inicio" class="intro container">
-      <div class="intro-copy">
-        <p class="eyebrow"><span class="status-dot"></span> Engenharia de Dados · Recife, Brasil</p>
-        <h1>Thomaz<br>Lima<span>.</span></h1>
-        <p class="intro-subtitle">Construindo sistemas que transformam dados em soluções.</p>
-        <p class="intro-description">Atuo em Engenharia de Dados na Visagio e curso Ciência da Computação na CESAR School. Trabalho com pipelines, plataformas de dados e desenvolvimento de software.</p>
-        <div class="intro-links"><a class="primary" href="#projetos">Ver meu portfólio <span class="arrow arrow-down" aria-hidden="true"></span></a><a class="text-link" href="https://github.com/Thomazrlima">GitHub <span class="arrow arrow-ne" aria-hidden="true"></span></a></div>
-      </div>
-      <figure class="intro-portrait">
-        <div class="portrait-line"></div>
-        <img src="images/pessoa.png" width="427" height="465" alt="Thomaz Lima">
-        <figcaption><span>THOMAZ LIMA</span><span>DATA &amp; SOFTWARE</span></figcaption>
-      </figure>
-    </section>
-    <section id="projetos" class="container section projects">
-      <div class="section-head"><div><p class="eyebrow">01 / Projetos selecionados</p><h2>Meu portfólio<span>.</span></h2></div><a class="text-link" href="https://github.com/Thomazrlima?tab=repositories">Mais projetos <span class="arrow arrow-ne" aria-hidden="true"></span></a></div>
-      <p class="section-lead">Projetos que desenvolvi ou dos quais participei, da construção de produtos digitais à engenharia e análise de dados.</p>
-      <div class="project-list">
-        <article class="project"><div class="project-number">01</div><div class="project-info"><p class="category">Produto digital · Projeto autoral</p><h3>APEX Reader</h3><p>Leitor digital do mangá APEX, com seis idiomas, navegação por capítulos, temas de leitura e distribuição otimizada de páginas.</p><ul class="tech-list" aria-label="Tecnologias"><li>JavaScript</li><li>HTML / CSS</li><li>Python</li></ul></div><div class="project-actions"><a class="project-open" href="https://apex-reader-demo-thomaz.admirablepeacock64.chatgpt.site">Ler online <span class="arrow arrow-ne" aria-hidden="true"></span></a><a href="https://github.com/Thomazrlima/apex-reader">Código no GitHub <span class="arrow arrow-ne" aria-hidden="true"></span></a></div></article>
-        <article class="project"><div class="project-number">02</div><div class="project-info"><p class="category">Software · Projeto em equipe</p><h3>Kreature</h3><p>Plataforma de gestão financeira pessoal para organizar contas, despesas, transferências, investimentos e importações de dados.</p><ul class="tech-list" aria-label="Tecnologias"><li>React</li><li>TypeScript</li><li>Supabase</li><li>PostgreSQL</li></ul></div><div class="project-actions"><a class="project-open" href="https://github.com/Taverna-Hub/Kreature">Ver projeto <span class="arrow arrow-ne" aria-hidden="true"></span></a></div></article>
-        <article class="project"><div class="project-number">03</div><div class="project-info"><p class="category">Dados &amp; software · Projeto acadêmico</p><h3>Saltim Café</h3><p>Sistema de gestão de cafeteria que integra estoque, vendas, compras, fornecedores e indicadores operacionais, com recursos de análise de dados.</p><ul class="tech-list" aria-label="Tecnologias"><li>FastAPI</li><li>React</li><li>PostgreSQL</li><li>MLflow</li></ul></div><div class="project-actions"><a class="project-open" href="https://github.com/Voltz-Corp/Projetos-6-Saltim">Ver projeto <span class="arrow arrow-ne" aria-hidden="true"></span></a></div></article>
-        <article class="project"><div class="project-number">04</div><div class="project-info"><p class="category">Back-end · Projeto acadêmico</p><h3>ForgeFit</h3><p>Sistema para gestão de academias e aulas coletivas, com reservas e controle de presença. Contribuí nas regras de frequência, bloqueio, cancelamento e reembolso.</p><ul class="tech-list" aria-label="Tecnologias"><li>Java</li><li>Spring Boot</li><li>Padrões de projeto</li></ul></div><div class="project-actions"><a class="project-open" href="https://forgefit.vercel.app/">Ver demonstração <span class="arrow arrow-ne" aria-hidden="true"></span></a><a href="https://github.com/Thomazrlima/ForgeFit">Código no GitHub <span class="arrow arrow-ne" aria-hidden="true"></span></a></div></article>
-      </div>
-    </section>
-    <section id="sobre" class="container section about">
-      <div class="about-photo"><img src="images/foto.png" alt="Thomaz Lima" width="366" height="488" loading="lazy"></div>
-      <div class="about-copy"><p class="eyebrow">02 / Sobre mim</p><h2>Dados, tecnologia<br>e curiosidade<span>.</span></h2><p>Sou estudante de Ciência da Computação na CESAR School e profissional de Engenharia de Dados na Visagio. Meu foco está em construir e modernizar pipelines de dados, organizar fluxos de processamento e aproximar a tecnologia de necessidades reais.</p><p>Em 2025, concluí uma experiência de mobilidade acadêmica em Engenharia Informática na Universidade do Algarve, em Portugal. Gosto de explorar como dados, software e comunicação se complementam, tanto no trabalho quanto nos projetos pessoais.</p>
-      <div class="experience"><div><span>Atual</span><strong>Visagio</strong><small>Engenharia de Dados</small></div><div><span>Graduação</span><strong>CESAR School</strong><small>Ciência da Computação</small></div><div><span>2025</span><strong>Universidade do Algarve</strong><small>Mobilidade acadêmica</small></div></div>
-      </div>
-    </section>
-    <section id="especialidades" class="container section specialties">
-      <div class="section-head"><div><p class="eyebrow">03 / Especialidades</p><h2>Como eu trabalho<span>.</span></h2></div></div>
-      <div class="specialty-list">
-        <div><span class="specialty-index">01.</span><h3>Engenharia de Dados</h3><p>Ingestão, transformação e integração de dados; desenvolvimento de pipelines ETL/ELT e processamento distribuído.</p><p class="tool-text">Databricks · PySpark · Spark SQL · Azure Data Factory</p></div>
-        <div><span class="specialty-index">02.</span><h3>Modelagem &amp; Analytics</h3><p>Modelagem de dados, análise exploratória, visualização e construção de soluções orientadas a dados.</p><p class="tool-text">Python · SQL · PostgreSQL · Pandas · Power BI</p></div>
-        <div><span class="specialty-index">03.</span><h3>Desenvolvimento</h3><p>APIs, automação e aplicações web com foco em confiabilidade, manutenção e uso real.</p><p class="tool-text">FastAPI · Java / Spring · Git · Docker · React</p></div>
-      </div>
-    </section>
-    <section class="container section challenge" id="desafio">
-      <div><p class="eyebrow">Extra / Interativo</p><h2>Pipeline Challenge<span>.</span></h2><p>Consegue colocar na ordem as etapas de um pipeline de dados? Experimente o fluxo simplificado de extração, processamento e entrega.</p></div>
-      <details class="challenge-panel"><summary>Jogar o desafio <span class="arrow arrow-down" aria-hidden="true"></span></summary><div class="challenge-body">
-        <p id="challenge-hint">Selecione as etapas na ordem correta. Use os botões ou o teclado.</p>
-        <div id="stage-options" class="stage-options" aria-describedby="challenge-hint"></div>
-        <ol id="stage-order" class="stage-order" aria-label="Ordem selecionada"></ol>
-        <div class="challenge-actions"><button type="button" id="check-order" disabled>Conferir</button><button type="button" id="reset-order">Recomeçar</button></div>
-        <p id="challenge-feedback" class="challenge-feedback" aria-live="polite"></p>
-      </div></details>
-    </section>
-  </main>
-  <footer id="contato">
-    <div class="container footer-inner"><div><p class="eyebrow">04 / Contato</p><h2>Vamos conversar<span>?</span></h2><p>Entre em contato pelo LinkedIn ou conheça meus projetos no GitHub.</p></div>
-    <div class="footer-links"><a href="https://www.linkedin.com/in/thomazrlima/">LinkedIn <span class="arrow arrow-ne" aria-hidden="true"></span></a><a href="https://github.com/Thomazrlima">GitHub <span class="arrow arrow-ne" aria-hidden="true"></span></a></div>
-    <div class="footer-bottom"><a href="#inicio"><img alt="Thomaz Lima" src="images/logo.png" width="98" height="33"></a><span>© 2026 Thomaz Lima</span><a href="#inicio">Voltar ao início <span class="arrow arrow-up" aria-hidden="true"></span></a></div></div>
-  </footer>
+    
+    <header>
+        <div class="interface">
+            <div class="logo">
+                <a href="#inicio">
+                    <img src="images/logo.png" alt="Thomaz Lima">
+                </a>
+            </div><!--logo-->
+
+            <nav class="menu-desktop">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#especialidades">Especialidades</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                </ul>
+            </nav>
+
+            <div class="btn-contato">
+                <a href="https://www.linkedin.com/in/thomazrlima/" target=_blank>
+                    <button>Contato</button>
+                </a>
+            </div><!--btn-contato-->
+
+            <button class="btn-abrir-menu" id="btn-menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-mobile"><span></span><span></span><span></span></button>
+
+            <div class="menu-mobile" id="menu-mobile" inert aria-hidden="true">
+                <button type="button" class="btn-fechar" aria-label="Fechar menu">×</button>
+
+                <nav>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#especialidades">Especialidades</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#projetos">Projetos</a></li>
+                        <li><a href="https://www.linkedin.com/in/thomazrlima/" target=_blank>Contato</a></li>
+                    </ul>
+                </nav>
+
+            </div><!--menu-mobile-->
+            <div class="overlay-menu" id="overlay-menu"></div>
+        </div><!--interface-->
+    </header>
+
+    <main>
+        <section id="inicio" class="topo-do-site">
+            <div class="interface">
+                <div class="flex">
+                    <div class="txt-topo-site">
+                        <h1>TRANSFORMANDO DADOS EM CONHECIMENTO E DECISÕES ESTRATÉGICAS<span>.</span></h1>
+                        <p>Atuo em Engenharia de Dados na Visagio e curso Ciência da Computação na CESAR School. Trabalho com pipelines de dados, processamento distribuído e desenvolvimento de software, usando Databricks, PySpark e SQL.</p>
+
+                        <div class="btn-contato">
+                            <a href="#projetos">
+                                <button>Veja meu portfólio</button>
+                            </a>
+                        </div>
+                    </div><!--txt-topo-site-->
+
+                    <div class="img-topo-site">
+                        <img src="images/pessoa.png" alt="">
+                    </div><!--img-topo-site-->
+                </div><!--flex-->
+            </div><!--interface-->
+        </section><!--topo-do-site-->
+
+        <section id="especialidades" class="especiliadades">
+            <div class="interface">
+                <h2 class="titulo">MINHAS <span>ESPECIALIDADES.</span></h2>
+                <div class="flex">
+                    <div class="especialidades-box">
+                        <i class="bi bi-bar-chart"></i>
+                        <h3>Engenharia de Dados</h3>
+                        <p>Construção de pipelines ETL/ELT, ingestão e processamento distribuído de dados com Databricks, PySpark e SQL.</p>
+                    </div><!--especialidades-box-->
+
+                    <div class="especialidades-box">
+                        <i class="bi bi-database"></i>
+                        <h3>Modelagem e Analytics</h3>
+                        <p>Modelagem de dados, análise exploratória, visualização e soluções de analytics com Python, SQL e Power BI.</p>
+                    </div><!--especialidades-box-->
+
+                    <div class="especialidades-box">
+                        <i class="bi bi-graph-up"></i>
+                        <h3>Desenvolvimento de Software</h3>
+                        <p>Desenvolvimento de APIs, automação e aplicações web com FastAPI, Java, Spring e React.</p>
+                    </div><!--especialidades-box-->
+                </div><!--flex-->
+            </div><!--interface-->
+        </section><!--especiliadades-->
+
+        <section id="sobre" class="sobre">
+            <div class="interface">
+                <div class="flex">
+                    <div class="img-sobre">
+                        <img src="images/foto.png" alt="">
+                    </div><!--img-sobre-->
+
+                    <div class="txt-sobre">
+                        <h2>MUITO PRAZER, <span>SOU THOMAZ LIMA.</span></h2>
+                        <p>Atuo em Engenharia de Dados na Visagio e curso Ciência da Computação na CESAR School. Meu foco está na construção e modernização de pipelines, integração de dados e desenvolvimento de soluções de software.</p>
+                        <p>Em 2025, concluí uma mobilidade acadêmica em Engenharia Informática na Universidade do Algarve, em Portugal. Gosto de explorar como dados, software e comunicação se complementam, tanto no trabalho quanto em projetos pessoais.</p>
+                        <div class="btn-social">
+                            <a href="https://github.com/Thomazrlima"><button><i class="bi bi-github"></i></button></a>
+                            <a href="https://www.linkedin.com/in/thomazrlima/"><button><i class="bi bi-linkedin"></i></button></a>
+                        </div><!--btn-social-->
+                    </div><!--txt-sobre-->
+                </div><!--flex-->
+            </div><!--interface-->
+        </section><!--sobre-->
+
+<section id="projetos" class="portfolio"><div class="interface"><h2 class="titulo">MEU <span>PORTFÓLIO.</span></h2><p class="portfolio-intro">Projetos pessoais e acadêmicos que combinam dados, software e criatividade.</p><div class="project-gallery"><article class="project-tile"><a class="project-media apex" href="https://apex-reader-demo-thomaz.admirablepeacock64.chatgpt.site"><img src="images/projects/apex.jpg" alt="Captura real arquivada do APEX Reader" loading="lazy"></a><div class="project-text"><p class="project-type">LEITOR DIGITAL</p><h3>APEX Reader</h3><p>Leitor do mangá APEX, com seis idiomas e navegação por capítulos.</p><div class="project-links"><a href="https://apex-reader-demo-thomaz.admirablepeacock64.chatgpt.site">Ler online</a><a href="https://github.com/Thomazrlima/apex-reader">GitHub</a></div></div></article><article class="project-tile"><a class="project-media kreature" href="https://github.com/Taverna-Hub/Kreature"><img src="images/projects/kreature.svg" alt="Logo oficial de Kreature" loading="lazy"></a><div class="project-text"><p class="project-type">GESTÃO FINANCEIRA</p><h3>Kreature</h3><p>Controle de contas, despesas, investimentos e importação de dados financeiros.</p><div class="project-links"><a href="https://github.com/Taverna-Hub/Kreature">GitHub</a></div></div></article><article class="project-tile"><a class="project-media saltim" href="https://github.com/Voltz-Corp/Projetos-6-Saltim"><img src="images/projects/saltim.jpg" alt="Logo oficial de Saltim Café" loading="lazy"></a><div class="project-text"><p class="project-type">DADOS & SOFTWARE</p><h3>Saltim Café</h3><p>Gestão operacional de cafeteria, com estoque, vendas, compras e análise de dados.</p><div class="project-links"><a href="https://github.com/Voltz-Corp/Projetos-6-Saltim">GitHub</a></div></div></article><article class="project-tile"><a class="project-media forgefit" href="https://forgefit.vercel.app/"><img src="images/projects/forgefit.png" alt="Logo oficial do ForgeFit" loading="lazy"></a><div class="project-text"><p class="project-type">DESENVOLVIMENTO BACK-END</p><h3>ForgeFit</h3><p>Gestão de academias, reservas, controle de frequência e regras de cancelamento.</p><div class="project-links"><a href="https://forgefit.vercel.app/">Demonstração</a><a href="https://github.com/Thomazrlima/ForgeFit">GitHub</a></div></div></article></div></div></section><section id="desafio" class="pipeline-section"><div class="interface"><h2 class="titulo">PIPELINE <span>CHALLENGE.</span></h2><p class="pipeline-intro">Conecte as etapas para transformar dados brutos em informação disponível.</p><div class="pipeline-board"><div class="pipeline-label"><span>ENTRADA</span><span>SAÍDA</span></div><ol id="pipeline-slots" aria-label="Fluxo de dados"><li><span>01</span><strong>Conectar etapa</strong></li><li><span>02</span><strong>Conectar etapa</strong></li><li><span>03</span><strong>Conectar etapa</strong></li><li><span>04</span><strong>Conectar etapa</strong></li><li><span>05</span><strong>Conectar etapa</strong></li></ol><div class="pipeline-options"><p>Escolha a próxima etapa</p><div id="pipeline-options" aria-label="Etapas disponíveis"></div></div><div class="pipeline-bottom"><p id="pipeline-feedback" aria-live="polite">Aguardando as conexões.</p><button id="pipeline-reset" type="button">Reiniciar</button></div></div></div></section>
+        
+
+    </main>
+
+    <footer>
+        <div class="interface">
+            <div class="line-footer">
+                <div class="flex">
+                    <div class="logo-footer">
+                        <img src="images/logo.png" alt="Thomaz Lima">
+                    </div><!--logo-footer-->
+                    <div class="btn-social">
+                        <a href="https://github.com/Thomazrlima"><button><i class="bi bi-github"></i></button></a>
+                        <a href="https://www.linkedin.com/in/thomazrlima/"><button><i class="bi bi-linkedin"></i></button></a>
+                    </div><!--btn-social-->
+                </div>
+            </div><!--line-footer-->
+
+            <div class="line-footer borda">
+                <p><i class="bi bi-envelope-fill"></i> <a href="https://www.linkedin.com/in/thomazrlima/">linkedin.com/in/thomazrlima</a></p>
+            </div><!--line-footer-->
+        </div><!--interface-->
+    </footer>
+
 </body>
 </html>
