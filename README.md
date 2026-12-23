@@ -67,4 +67,4 @@ Abra [http://localhost:8000](http://localhost:8000).
 
 ## Licença
 
-Consulte o arquivo [LICENSE](LICENSE).
+Consulte o arquivo [LICENSE](LICENSE). Os ícones locais são do [Bootstrap Icons v1.10.5](https://github.com/twbs/icons/tree/v1.10.5), sob [licença MIT](docs/BOOTSTRAP-ICONS-LICENSE.md).
