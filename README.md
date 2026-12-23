@@ -1,56 +1,70 @@
-# 💼 Portfólio
+<div align="center">
+  <a href="https://thomazrlima.github.io/">
+    <img src="docs/portfolio-desktop.webp" alt="Portfólio pessoal de Thomaz Lima" width="100%">
+  </a>
+  <br>
+  <h1>Thomaz Lima | Portfólio</h1>
+  <p><strong>Engenharia de Dados · Desenvolvimento de Software</strong></p>
+  <p><a href="https://thomazrlima.github.io/">Acessar o site</a> · <a href="https://www.linkedin.com/in/thomazrlima/">LinkedIn</a> · <a href="https://github.com/Thomazrlima">GitHub</a></p>
+</div>
 
-<p align="center">
-  <img
-    width="350"
-    display="inline-block"
-    src="https://www.swic.edu/wp-content/uploads/2021/05/portfolio.png"
-    alt="Logo do Portfólio"
-  />
-</p>
+## Sobre
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Em%20desenvolvimento-green?style=flat-square" alt="Status" />
-  <img src="https://img.shields.io/github/repo-size/Thomazrlima/Thomazrlima.github.io?style=flat" alt="Repository Size" />
-  <img src="https://img.shields.io/github/languages/count/Thomazrlima/Thomazrlima.github.io?style=flat&logo=python" alt="Language Count" />
-  <img src="https://img.shields.io/github/commit-activity/t/Thomazrlima/Thomazrlima.github.io?style=flat&logo=github" alt="Commit Activity" />
-  <a href="LICENSE.md"><img src="https://img.shields.io/github/license/Thomazrlima/Thomazrlima.github.io" alt="License" /></a>
-</p>
+Portfólio pessoal com meus projetos, trajetória acadêmica e especialidades. Atuo em Engenharia de Dados na Visagio, curso Ciência da Computação na CESAR School e concluí uma mobilidade acadêmica na Universidade do Algarve em 2025.
 
-## 📋 Sobre o Projeto
+O site mantém sua identidade original: preto, azul `#0494ea`, tipografia Poppins e marca própria. A interface foi organizada para tornar os projetos fáceis de encontrar em computadores e celulares.
 
-Este é o meu site portfólio, onde compartilho informações sobre mim, meus projetos e minhas habilidades. Desenvolvido para apresentar meu trabalho, experiência e habilidades aos potenciais empregadores, clientes e colaboradores.
+## Projetos selecionados
 
-## ✨ Características
+<img src="docs/portfolio-projetos.webp" alt="Galeria de projetos do portfólio, com APEX Reader, Kreature, Saltim Café e ForgeFit" width="100%">
 
-- **Design Responsivo**: Adaptável a diferentes tamanhos de tela
-- **Navegação Intuitiva**: Interface clara e fácil de usar
-- **Seções Organizadas**: Conteúdo distribuído de forma lógica
+| Projeto | O que desenvolve | Acesso |
+| :--- | :--- | :--- |
+| **APEX Reader** | Leitura digital, navegação por capítulos e suporte a seis idiomas. | [Leitor](https://apex-reader-demo-thomaz.admirablepeacock64.chatgpt.site) · [Código](https://github.com/Thomazrlima/apex-reader) |
+| **Kreature** | Gestão financeira pessoal e importação de dados. | [Código](https://github.com/Taverna-Hub/Kreature) |
+| **Saltim Café** | Gestão operacional de cafeteria e análise dos dados de estoque e vendas. | [Código](https://github.com/Voltz-Corp/Projetos-6-Saltim) |
+| **ForgeFit** | Gestão de academias, reservas, presença e cancelamento. | [Demonstração](https://forgefit.vercel.app/) · [Código](https://github.com/Thomazrlima/ForgeFit) |
 
-## 🛠️ Tecnologias Utilizadas
+As imagens da galeria são uma captura arquivada da interface do APEX Reader e as marcas oficiais publicadas nos repositórios dos demais projetos. Não são mockups.
 
-- **HTML5** - Estruturação do conteúdo
-- **CSS3** - Estilização e design responsivo
-- **JavaScript** - Interatividade e funcionalidades dinâmicas
+## Pipeline Challenge
 
-## 📁 Estrutura do Projeto
+Uma interação opcional para conectar, em ordem, as etapas simplificadas de um pipeline. O desafio roda diretamente no navegador, não coleta dados pessoais nem exige login.
 
+<img src="docs/pipeline-challenge.webp" alt="Pipeline Challenge com cinco etapas conectadas" width="100%">
+
+## Tecnologias
+
+- **HTML5**: conteúdo e estrutura semântica.
+- **CSS3**: layout responsivo, identidade e componentes visuais.
+- **JavaScript**: navegação e interação com o pipeline.
+- **GitHub Pages**: hospedagem estática.
+
+## Executar localmente
+
+Não há instalação de dependências nem etapa de compilação.
+
+```bash
+git clone https://github.com/Thomazrlima/Thomazrlima.github.io.git
+cd Thomazrlima.github.io
+python -m http.server 8000
 ```
-📦 portfolio/
-├── 📂 assets/
-│   ├── 📂 css/
-│   │   └── style.css          # Estilos do site
-│   └── 📂 js/
-│       └── script.js          # Lógica e interatividade
-├── 📄 index.html              # Página principal
-└── 📄 README.md               # Documentação do projeto
+
+Abra [http://localhost:8000](http://localhost:8000).
+
+```text
+.
+├── index.html      # Conteúdo e navegação
+├── style.css       # Identidade visual e responsividade
+├── menu.js         # Menu móvel e interação
+├── images/         # Marca e mídias dos projetos
+└── docs/           # Capturas do site
 ```
 
-## 🚀 Como Visualizar
+## Visualização em celular
 
-1. Acesse o site: [Thomazrlima.github.io](https://Thomazrlima.github.io)
-2. Navegue pelas seções para conhecer mais sobre meu trabalho
+<img src="docs/portfolio-mobile.webp" alt="Página inicial do portfólio em dispositivo móvel" width="360">
 
-## 📞 Contato
+## Licença
 
-Fique à vontade para explorar o código e entrar em contato caso tenha alguma sugestão ou oportunidade de colaboração!
+Consulte o arquivo [LICENSE](LICENSE).
