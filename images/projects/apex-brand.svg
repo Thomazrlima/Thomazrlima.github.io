@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="55 4 922 249" role="img" aria-labelledby="apex">
+  <title id="apex">APEX</title>
+  <g fill="#fff" stroke="#20242d" stroke-width="5" paint-order="stroke fill" stroke-linejoin="round" fill-rule="evenodd">
+    <path d="M64 243 136 72 237 65 313 225 240 231 226 198 158 202 147 237Z M169 168 211 164 188 112Z"/>
+    <path d="M309 225 300 61 468 49Q488 48 507 72L510 128Q498 148 482 157Q477 159 468 159L382 166 385 220Z M379 97 425 93Q433 92 434 102L435 117Q435 127 428 128L381 130Z"/>
+    <path d="M525 218 516 46 702 33 704 76 589 83 590 106 705 97 707 137 592 145 594 170 711 161 713 204Z"/>
+  </g>
+  <path fill="#d80619" stroke="#fff" stroke-width="1.5" paint-order="stroke fill" stroke-linejoin="round" d="M710 33 808 25 845 71 883 20 967 14 888 109 955 188 865 196 830 150 795 200 717 206 782 116Z"/>
+</svg>
